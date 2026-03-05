@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shruti Choudhary — CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --page: #faf9f6;
+      --ink: #1a1a1a;
+      --mid: #555;
+      --light: #888;
+      --rule: #d8d4cc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #e8e4dc;
+      font-family: 'EB Garamond', Georgia, serif;
+      color: var(--ink);
+      padding: 3rem 1.5rem;
+    }
+    .page {
+      background: var(--page);
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 4rem 4.5rem;
+      box-shadow: 0 4px 40px rgba(0,0,0,0.13), 0 1px 4px rgba(0,0,0,0.07);
+    }
+    /* HEADER */
+    .cv-header { text-align: center; padding-bottom: 1.6rem; border-bottom: 2px solid var(--ink); margin-bottom: 1.8rem; }
+    .cv-name { font-size: 2.2rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; margin-bottom: 0.65rem; }
+    .cv-contact {
+      font-family: 'DM Mono', monospace; font-size: 0.7rem; color: var(--mid);
+      letter-spacing: 0.03em; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.5rem;
+    }
+    .cv-contact a { color: var(--mid); text-decoration: none; }
+    .cv-contact a:hover { color: var(--ink); text-decoration: underline; }
+    /* SECTION */
+    .cv-section { margin-bottom: 1.9rem; }
+    .cv-section-title {
+      font-family: 'DM Mono', monospace; font-size: 0.63rem; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--ink);
+      border-bottom: 1px solid var(--ink); padding-bottom: 0.3rem; margin-bottom: 1rem;
+    }
+    .cv-section-sub {
+      font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--light); margin: 1rem 0 0.55rem;
+    }
+    /* ENTRY */
+    .entry { display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; margin-bottom: 0.85rem; align-items: start; }
+    .entry-left { grid-column: 1; }
+    .entry-title { font-size: 1rem; font-weight: 500; line-height: 1.4; }
+    .entry-sub { font-size: 0.9rem; font-style: italic; color: var(--mid); line-height: 1.5; }
+    .entry-detail { font-size: 0.87rem; color: var(--mid); line-height: 1.65; margin-top: 0.18rem; }
+    .entry-date { font-family: 'DM Mono', monospace; font-size: 0.63rem; color: var(--light); white-space: nowrap; padding-top: 0.22rem; text-align: right; }
+    /* NUMBERED */
+    .award-entry { display: grid; grid-template-columns: 1.8rem 1fr; gap: 0 0.4rem; margin-bottom: 0.42rem; align-items: baseline; }
+    .award-num { font-family: 'DM Mono', monospace; font-size: 0.65rem; color: var(--light); text-align: right; }
+    .award-text { font-size: 0.9rem; line-height: 1.55; color: var(--ink); }
+    /* LISTS */
+    .bullet-list { list-style: none; }
+    .bullet-list li { font-size: 0.9rem; line-height: 1.65; padding-left: 1.1rem; position: relative; margin-bottom: 0.28rem; }
+    .bullet-list li::before { content: '—'; position: absolute; left: 0; color: var(--light); font-size: 0.78rem; }
+    .plain-list { list-style: none; }
+    .plain-list li { font-size: 0.9rem; line-height: 1.65; margin-bottom: 0.2rem; }
+    .link-list { list-style: none; }
+    .link-list li { font-family: 'DM Mono', monospace; font-size: 0.61rem; line-height: 1.75; word-break: break-all; margin-bottom: 0.1rem; }
+    .link-list li a { color: var(--mid); text-decoration: none; }
+    .link-list li a:hover { text-decoration: underline; }
+    a { color: var(--ink); }
+
+    @media (max-width: 600px) {
+      .page { padding: 2rem 1.4rem; }
+      .entry { grid-template-columns: 1fr; }
+      .entry-date { text-align: left; padding-top: 0; }
+    }
+    @media print {
+      body { background: white; padding: 0; }
+      .page { box-shadow: none; padding: 1.8cm 2cm; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="cv-header">
+    <div class="cv-name">Shruti Choudhary</div>
+    <div class="cv-contact">
+      <span><a href="mailto:shruti_choudhary@icloud.com">shruti_choudhary@icloud.com</a></span>
+      <span>+1 314 224 9970</span>
+      <span><a href="https://www.linkedin.com/in/choudhary-shruti/" target="_blank">linkedin.com/in/choudhary-shruti</a></span>
+      <span><a href="https://scholar.google.com/citations?user=_RCyseoAAAAJ" target="_blank">Google Scholar</a></span>
+    </div>
+  </header>
+
+  <!-- EDUCATION -->
+  <section class="cv-section">
+    <div class="cv-section-title">Education</div>
+
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Ph.D., Chemical Environmental and Materials Engineering</div>
+        <div class="entry-sub">University of Miami (UM), Miami, USA</div>
+        <div class="entry-detail">Advisor: Prof. Pratim Biswas &nbsp;·&nbsp; Dissertation: <em>Particulate Matter Sensing and Characterization in Occupational Environments</em></div>
+      </div>
+      <div class="entry-date">Aug 2021 – Dec 2025</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">M.Eng., Energy Environmental and Chemical Engineering</div>
+        <div class="entry-sub">Washington University in St. Louis (WashU), St. Louis, USA</div>
+        <div class="entry-detail">Advisor: Prof. Pratim Biswas</div>
+      </div>
+      <div class="entry-date">Jan 2020 – Aug 2021</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">B.Tech., Electronics and Telecommunication Engineering</div>
+        <div class="entry-sub">Army Institute of Technology, University of Pune, India</div>
+        <div class="entry-detail">Advisor: Prof. G R Patil</div>
+      </div>
+      <div class="entry-date">July 2014 – June 2018</div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="cv-section">
+    <div class="cv-section-title">Skills</div>
+    <ul class="bullet-list">
+      <li>Artificial Intelligence application (Physics-Informed Neural Network), Random Forest Model, Data Analysis and Visualization</li>
+      <li>Optical system design and simulation, Laser systems</li>
+      <li>Material synthesis (Hydrothermal, Solvothermal, Chemical Vapor Deposition, Sol Gel, Spray Pyrolysis — Spray, Furnace, Thin Film Synthesis)</li>
+      <li>Material characterization (SEM, EDX, TEM, ICP-MS, Gas Chromatography, XRD, Dynamic Light Scattering, Cyclic Voltammetry)</li>
+      <li>Embedded systems, Circuit design</li>
+      <li>RNA Extraction, Reverse Transcription Polymerase Chain Reaction</li>
+      <li>Aerosol instrumentation: Low-cost PM Sensors, Scanning Mobility Particle Sizer, Condensational Particle Counter, Elemental and Organic Carbon Analyzer, X-ray Metal Analysis, Beta Attenuation Monitor, Impactor, Viable Virus Aerosol Sampler, Bioaerosol Sampler, Aerodynamic Particle Sizer, Optical Particle Spectrometer</li>
+      <li>Programming &amp; Software: MATLAB &amp; SIMULINK, Python, C++, R, LabVIEW, SolidWorks, COMSOL, Zemax, EAGLE, SPSS, Visual Studio</li>
+      <li>Soft Skills: Work Ethic, Problem Solving, Leadership, Critical Thinking, Adaptability, Teamwork, Public Speaking, Networking, Coachable, Resilience, Mentoring, Science Outreach</li>
+    </ul>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="cv-section">
+    <div class="cv-section-title">Experience</div>
+
+    <div class="cv-section-sub">Work Experience</div>
+
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Founder — Apiflair Technologies</div>
+        <div class="entry-detail">Bio-inspired robots for bio-surveillance and automated pollen transport</div>
+      </div>
+      <div class="entry-date">Oct 2025 – Present</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Graduate Student Researcher</div>
+        <div class="entry-sub">University of Miami</div>
+      </div>
+      <div class="entry-date">Sept 2021 – Dec 2025</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Graduate Student Researcher</div>
+        <div class="entry-sub">Washington University in St. Louis</div>
+      </div>
+      <div class="entry-date">Jan 2020 – Sept 2021</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Research Scholar</div>
+        <div class="entry-sub">Delhi Pollution Control Committee &amp; WashU</div>
+      </div>
+      <div class="entry-date">Jan 2019 – Dec 2019</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Research Intern</div>
+        <div class="entry-sub">Indian Institute of Technology, Indore</div>
+      </div>
+      <div class="entry-date">June 2018 – Aug 2018</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Project Intern</div>
+        <div class="entry-sub">3DPLM and Dassault Systèmes</div>
+      </div>
+      <div class="entry-date">Dec 2016 – Feb 2017</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Project Intern</div>
+        <div class="entry-sub">LNMIIT</div>
+      </div>
+      <div class="entry-date">June 2016 – July 2016</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left">
+        <div class="entry-title">Undergraduate Researcher</div>
+        <div class="entry-sub">Army Institute of Technology</div>
+      </div>
+      <div class="entry-date">Sept 2014 – Oct 2016</div>
+    </div>
+
+    <div class="cv-section-sub" style="margin-top:1.2rem;">Entrepreneurship Training</div>
+    <ul class="plain-list">
+      <li>eMerge Americas Accelerator, Spring 2025</li>
+      <li>USTAAR 2024, UM</li>
+      <li>Women Making Moves, UM Launchpad, Spring 2024</li>
+      <li>Built in Miami Startup Program, Venture Miami, Spring 2024</li>
+      <li>I-Corps @ National Center for Advancing Translational Sciences Miami Regional Program, Spring 2023</li>
+    </ul>
+
+    <div class="cv-section-sub" style="margin-top:1.2rem;">Leadership</div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Founder and Host — <em>Talk to an Aerosol Scientist</em> Podcast</div></div>
+      <div class="entry-date">Mar 2024 – Present</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">President and Co-founder, UM AAAR Student Chapter</div></div>
+      <div class="entry-date">June 2022 – July 2024</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Department Student Lead, COE PhD Student Advisory Council, UM</div></div>
+      <div class="entry-date">Nov 2022 – July 2024</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Senator, Graduate Student Association, UM</div></div>
+      <div class="entry-date">Aug 2021 – May 2023</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Chair, Social and Civic Engagement Committee, UM Graduate Student Association</div></div>
+      <div class="entry-date">Aug 2022 – May 2023</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Delegate, Harvard Project for Asia and International Relations</div></div>
+      <div class="entry-date">Feb 2023</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">President, Robotics Club, Army Institute of Technology</div></div>
+      <div class="entry-date">Aug 2016 – Aug 2017</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Student Delegate, Academic Advisory Committee, AIT (University of Pune)</div></div>
+      <div class="entry-date">Aug 2016 – Aug 2017</div>
+    </div>
+
+    <div class="cv-section-sub" style="margin-top:1.2rem;">Mentorship &amp; Teaching</div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Course Instructor — Aerosol Science and Engineering, Global Challenges in Eng &amp; Tech (Undergrad), UM</div></div>
+      <div class="entry-date">Jan 2023 – May 2023</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Teaching Assistant — Introduction to Environmental Engineering (Undergrad), UM</div></div>
+      <div class="entry-date">Aug 2022 – Dec 2022</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Project Mentor — Global Challenges in Eng &amp; Tech, UM (4 Undergraduate Teams)</div></div>
+      <div class="entry-date">Oct 2021 – Dec 2021</div>
+    </div>
+    <div class="entry">
+      <div class="entry-left"><div class="entry-title">Special Class — Low-cost PM sensor network for SARS-CoV-2 airborne transmission, WashU</div></div>
+      <div class="entry-date">Oct – Nov 2020</div>
+    </div>
+    <div class="entry" style="margin-top:0.4rem;">
+      <div class="entry-left">
+        <div class="entry-title" style="font-weight:400;font-size:0.9rem;">Research Mentees</div>
+        <div class="entry-detail">Soo-Jin Wu (Undergrad, 2020, WashU) &nbsp;·&nbsp; Darlington Imhanzuaria (Grad, 2022, UM) &nbsp;·&nbsp; Brittanie Pearson (Undergrad, 2023, UM) &nbsp;·&nbsp; Balgopal Moharana (Intern, 2024, UM) &nbsp;·&nbsp; Senior Design Team (Undergrad, Fall 2024–Spring 2025) &nbsp;·&nbsp; Nicolas Gallardo Plaza (Undergrad, 2025, UM)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section class="cv-section">
+    <div class="cv-section-title">Awards</div>
+
+    <div class="cv-section-sub">External</div>
+    <div class="award-entry"><div class="award-num">10.</div><div class="award-text">American Association for Aerosol Research (AAAR) Conference 2024 Student Travel Award, October 2024</div></div>
+    <div class="award-entry"><div class="award-num">9.</div><div class="award-text">Inducted to Bouchet Graduate Honor Society, Yale University, 2024</div></div>
+    <div class="award-entry"><div class="award-num">8.</div><div class="award-text">Honorable Mention, Best Student Poster, Occupational Health and Safety Section, 151st American Public Health Association Annual Meeting, 2023, Atlanta — for assessment of aerosol exposure to firefighters during gear doffing</div></div>
+    <div class="award-entry"><div class="award-num">7.</div><div class="award-text">AAAR Video Art Competition — 3rd Prize, 41st AAAR Conference, 2023, Portland</div></div>
+    <div class="award-entry"><div class="award-num">6.</div><div class="award-text">AAAR 2023 Social Media Ambassador Award, 41st AAAR Conference, 2023, Portland</div></div>
+    <div class="award-entry"><div class="award-num">5.</div><div class="award-text">Poster Presentation Award — 1st Prize, 52nd International Conference on Environmental Systems, 2023, Calgary — physics-informed neural network for real-time particle characterization</div></div>
+    <div class="award-entry"><div class="award-num">4.</div><div class="award-text">Poster Presentation Award — 1st Prize, 5th International Firefighter Cancer Symposium, 2023, Miami — real-time measurement of aerosol emission during live fire training</div></div>
+    <div class="award-entry"><div class="award-num">3.</div><div class="award-text">AAAR Video Art Competition — 1st Prize, 40th AAAR Conference, 2022, Raleigh</div></div>
+    <div class="award-entry"><div class="award-num">2.</div><div class="award-text">Student Oral Presentation Winner, 40th AAAR Annual Conference, 2022, Raleigh</div></div>
+    <div class="award-entry"><div class="award-num">1.</div><div class="award-text">Poster Presentation Award — 1st Prize, 51st International Conference on Environmental Systems, 2022, St. Paul — design of Multi-Wavelength Multi-Angle Particle Sensors for real-time particle characterization in air</div></div>
+
+    <div class="cv-section-sub" style="margin-top:1rem;">University</div>
+    <div class="award-entry"><div class="award-num">9.</div><div class="award-text">Emerging Venture Award (from UM Launchpad), April 2025</div></div>
+    <div class="award-entry"><div class="award-num">8.</div><div class="award-text">Student Poster Competition — 1st Prize, 2nd Center for Aerosol Science and Technology Workshop, 2024, Miami — whole genome analysis of aerosol emissions from wastewater treatment plant</div></div>
+    <div class="award-entry"><div class="award-num">7.</div><div class="award-text">Three-Minute Research Competition — 3rd Prize, 2nd Center for Aerosol Science and Technology Workshop, 2024, Miami</div></div>
+    <div class="award-entry"><div class="award-num">6.</div><div class="award-text">Leadership Award — University of Miami Graduate Student Association, 2023, Miami</div></div>
+    <div class="award-entry"><div class="award-num">5.</div><div class="award-text">Outstanding Poster Award — College of Engineering Research Day, University of Miami, 2023 (Aerosol Science and Technology) — multi-wavelength multi-angle particle characterization on real-time scale</div></div>
+    <div class="award-entry"><div class="award-num">4.</div><div class="award-text">Rothberg Catalyzer Award ($2,000) for BioCapAir (Startup Competition), 2023, Miami — real-time pathogen detection in the air</div></div>
+    <div class="award-entry"><div class="award-num">3.</div><div class="award-text">Shrimati Shashikala Vasant Savarkar Memorial Award, 2019, Pune — for student with best technical skill set</div></div>
+    <div class="award-entry"><div class="award-num">2.</div><div class="award-text">Shrimati Shashikala Vasant Savarkar Memorial Award, 2018, Pune — for student with best technical skill set</div></div>
+    <div class="award-entry"><div class="award-num">1.</div><div class="award-text">Student Project Competition — 2nd Prize, Dept of Electronics and Telecommunication, 2016, Pune</div></div>
+
+    <div class="cv-section-sub" style="margin-top:1rem;">International Startup Pitch Competition Awards</div>
+    <ul class="bullet-list">
+      <li>Massachusetts Institute of Technology — Air, Water, and Agriculture Startup Competition (Top 7), 2025</li>
+      <li>eMerge Americas Startup Competition ($125K Winner) — Global Winner, 2025</li>
+      <li>Built in Miami Startup Competition by Venture Miami, City of Miami (Top 2) — Runner-Up, 2024</li>
+    </ul>
+  </section>
+
+  <!-- SCHOLARSHIPS -->
+  <section class="cv-section">
+    <div class="cv-section-title">Scholarships</div>
+    <div class="cv-section-sub">External</div>
+    <ul class="plain-list">
+      <li>International Air and Waste Management Scholarship Award, 2024</li>
+      <li>Florida Section — Air and Waste Management Scholarship Award, 2022</li>
+    </ul>
+    <div class="cv-section-sub" style="margin-top:0.8rem;">University</div>
+    <ul class="plain-list">
+      <li>4. &nbsp;UM College of Engineering Edosomwan Scholarship, 2024</li>
+      <li>3. &nbsp;UM College of Engineering Doctoral Fellowship, 2021–2022</li>
+      <li>2. &nbsp;James M. McKelvey Chemical Engineering Graduate Scholarship, WashU, 2020–2021</li>
+      <li>1. &nbsp;Army Group Insurance Fund Scholarship, Army Institute of Technology, Pune, 2014–2018</li>
+    </ul>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="cv-section">
+    <div class="cv-section-title">Peer Reviewed Journal Publications</div>
+    <div style="font-size:0.9rem;color:var(--mid);">Full list: <a href="https://scholar.google.com/citations?user=_RCyseoAAAAJ&hl=en&oi=ao" target="_blank">scholar.google.com/citations?user=_RCyseoAAAAJ</a></div>
+  </section>
+
+  <!-- MEDIA -->
+  <section class="cv-section">
+    <div class="cv-section-title">Media</div>
+    <div class="cv-section-sub">External</div>
+    <ul class="link-list">
+      <li><a href="https://refreshmiami.com/news/how-a-university-of-miami-startup-is-using-nanotechnology-to-transform-agriculture/" target="_blank">refreshmiami.com/news/how-a-university-of-miami-startup-is-using-nanotechnology-to-transform-agriculture/</a></li>
+      <li><a href="https://refreshmiami.com/news/built-in-miamis-second-cohort-pitches-startups-they-built-in-18-weeks/" target="_blank">refreshmiami.com/news/built-in-miamis-second-cohort-pitches-startups-they-built-in-18-weeks/</a></li>
+      <li><a href="https://www.youtube.com/watch?v=NrcMCfZD_KQ&t=1s" target="_blank">youtube.com/watch?v=NrcMCfZD_KQ</a></li>
+      <li><a href="https://www.stlpr.org/health-science-environment/2020-04-29/st-louis-engineers-put-homemade-mask-materials-to-the-test-as-n95-supply-dwindles" target="_blank">stlpr.org — St. Louis engineers put homemade mask materials to the test as N95 supply dwindles</a></li>
+      <li><a href="https://citrusindustry.net/2024/05/22/citrusmimic-detects-greening-kills-psyllids/" target="_blank">citrusindustry.net/2024/05/22/citrusmimic-detects-greening-kills-psyllids/</a></li>
+    </ul>
+    <div class="cv-section-sub" style="margin-top:0.9rem;">University</div>
+    <ul class="link-list">
+      <li><a href="https://news.med.miami.edu/electric-vehicle-fire-staged-to-study-environmental-health-ramifications/" target="_blank">news.med.miami.edu — Electric vehicle fire staged to study environmental health ramifications</a></li>
+      <li><a href="https://news.miami.edu/stories/2024/06/new-group-of-university-scholars-join-bouchet-honor-society.html" target="_blank">news.miami.edu — New group of university scholars join Bouchet Honor Society, 2024</a></li>
+      <li><a href="https://news.miami.edu/stories/2024/05/student-innovators-on-display.html" target="_blank">news.miami.edu — Student innovators on display, 2024</a></li>
+      <li><a href="https://news.miami.edu/stories/2024/01/blimp-takes-flight-to-analyze-atmospheric-aerosols.html" target="_blank">news.miami.edu — Blimp takes flight to analyze atmospheric aerosols, 2024</a></li>
+      <li><a href="https://news.miami.edu/stories/2021/09/researchers-developing-air-quality-sensors-to-detect-covid-19.html" target="_blank">news.miami.edu — Researchers developing air quality sensors to detect COVID-19, 2021</a></li>
+      <li><a href="https://news.miami.edu/stories/2025/05/feeding-the-multitudes-with-the-aid-of-nanotechnology.html" target="_blank">news.miami.edu — Feeding the multitudes with the aid of nanotechnology, 2025</a></li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
